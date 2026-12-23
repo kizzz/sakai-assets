@@ -1,11 +1,2 @@
-
-
-# Local agent state; keep reusable skills, documentation and tools.
-!**/.agents/
-**/.agents/*
-!**/.codex/skills/
-!**/docs/agents/
-!**/.agents/tools/
-
-# Generated agent execution files.
-.agents/
+# Local run output
+**/.agents/

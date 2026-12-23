@@ -4,11 +4,7 @@ url = "https://api.githubcopilot.com/mcp/"
 [mcp_servers.github.http_headers]
 "X-MCP-Toolsets" = "repos,projects,issues"
 
-# Shared local development MCP: Maximal :5005 and Echo API :5006.
-
-# Shared local development MCP: platform localhost HTTPS; Echo echo.localhost HTTPS.
-
-# Shared local development MCP: selected local HTTPS gateway origins from docs/URLS.txt.
+# Shared local development MCP: managed by .scripts/sync-local-mcp-configs.py from the workspace .codex/config.toml.
 # OAuth grants stay local to each developer; see workspace docs/agent-operations.md.
 [mcp_servers.eleon_admin]
 url = "https://localhost/_sys/mcp/admin"
