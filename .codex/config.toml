@@ -7,7 +7,7 @@ url = "https://api.githubcopilot.com/mcp/"
 # Shared local development MCP: managed by .scripts/sync-local-mcp-configs.py from the workspace .codex/config.toml.
 # OAuth grants stay local to each developer; see workspace docs/agent-operations.md.
 [mcp_servers.eleon_admin]
-url = "https://localhost/_sys/mcp/admin"
+url = "https://localhost:5005/_sys/mcp/admin"
 enabled = true
 startup_timeout_sec = 120
 tool_timeout_sec = 120
@@ -18,7 +18,7 @@ callback_url = "http://127.0.0.1:56001/callback"
 callback_port = 56001
 
 [mcp_servers.eleon_superadmin]
-url = "https://localhost/_sys/mcp/super-admin"
+url = "https://localhost:5005/_sys/mcp/super-admin"
 enabled = true
 startup_timeout_sec = 120
 tool_timeout_sec = 120
@@ -29,7 +29,7 @@ callback_url = "http://127.0.0.1:56002/callback"
 callback_port = 56002
 
 [mcp_servers.eleon_accounting]
-url = "https://localhost/_sys/mcp/accounting"
+url = "https://localhost:5005/_sys/mcp/accounting"
 enabled = true
 startup_timeout_sec = 120
 tool_timeout_sec = 120
@@ -40,7 +40,7 @@ callback_url = "http://127.0.0.1:56003/callback"
 callback_port = 56003
 
 [mcp_servers.eleon_echo]
-url = "https://echo.localhost/_sys/mcp/echo"
+url = "https://echo.localhost:5005/_sys/mcp/echo"
 enabled = true
 startup_timeout_sec = 120
 tool_timeout_sec = 120
